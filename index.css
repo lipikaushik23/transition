@@ -1,0 +1,26 @@
+.container{
+    background-color: blueviolet;
+    height: 30vw;
+    width: 50vw;
+}
+
+.box{
+    background-color: cadetblue;
+    height: 3vw;
+    width: 5vw;
+    /* transition-property: all;
+    transition-timing-function:ease-in-out;
+    transition-duration: 4s;
+    transition-delay: 3s; */
+
+    /* below mentioned is a shorthand technique to write all the transitions in one sentence */
+    transition:all 3s ease-in-out 1s;
+}
+
+.translate{
+    transform: translateX(10vh) translateY(10vw);
+    background-color: pink;
+    border-color: black;
+    border-radius: 50px;
+    scale: 2;
+}
